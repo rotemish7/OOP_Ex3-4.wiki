@@ -10,4 +10,4 @@ The server controls all the aspects of the game except the GUI, the gameGUI is c
 
 
 
-![image](https://user-images.githubusercontent.com/57870796/73138707-7adb6400-406e-11ea-9c13-75f1ac27ffd8.png)
+![image](https://user-images.githubusercontent.com/57870796/73138730-c261f000-406e-11ea-8dea-db1054a53892.png)
