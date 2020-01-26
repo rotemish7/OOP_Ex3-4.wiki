@@ -8,7 +8,6 @@ Fruit as two types:
 
 * Apple
 * banana
-* Apple:
 
 To be able to "eat" an apple you must approach him from a low to high, meaning: if an apple is located on the edge 4-5 you must approach from node 4 otherwise you wont "eat" the apple.
 
